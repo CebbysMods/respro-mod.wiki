@@ -4,7 +4,7 @@
 
 |Component|API package|Example class|Description|
 |---|---|---|---|
-|Respro Registry|lv.cebbys.mcmods.respro.api|**ResproRegistry**||
+|[Respro Registry](https://github.com/CebbysMods/respro-mod/wiki/Respro-Registry-API)|lv.cebbys.mcmods.respro.api|**ResproRegistry**||
 |Pack Supplier|lv.cebbys.mcmods.respro.api.supplier|**AssetSupplier**||
 |Pack|lv.cebbys.mcmods.respro.api.pack|**Assets**||
 |[Resource Builder](#A)|lv.cebbys.mcmods.respro.api.builder|**ResourceBuilder<I,R>**||
