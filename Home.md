@@ -4,9 +4,10 @@
 
 |Component|API package|Example class|Description|
 |---|---|---|---|
-|[Respro Registry](https://github.com/CebbysMods/respro-mod/wiki/Respro-Registry-API)|lv.cebbys.mcmods.respro.api|**ResproRegistry**||
-|Pack Supplier|lv.cebbys.mcmods.respro.api.supplier|**AssetSupplier**||
-|Pack|lv.cebbys.mcmods.respro.api.pack|**Assets**||
-|[Resource Builder](#A)|lv.cebbys.mcmods.respro.api.builder|**ResourceBuilder<I,R>**||
-|Initializer|lv.cebbys.mcmods.respro.api.initializer|**AssetResourcesInitializer**||
-|Respro Builders|lv.cebbys.mcmods.respro.api|**ResproBuilders**||
+|Pack|lv.cebbys.mcmods.respro.api.pack|Assets||
+|Pack Supplier|lv.cebbys.mcmods.respro.api.supplier|AssetSupplier||
+|[Respro Registry](../Respro-Registry-API)|lv.cebbys.mcmods.respro.api|ResproRegistry||
+|Resource|lv.cebbys.mcmods.respro.api.resource|AbstractResource||
+|Initializer|lv.cebbys.mcmods.respro.api.initializer|AssetResourcesInitializer||
+|[Resource Builder](#A)|lv.cebbys.mcmods.respro.api.builder|ResourceBuilder<I,R>||
+|Respro Builders|lv.cebbys.mcmods.respro.api|ResproBuilders||
