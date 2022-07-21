@@ -1,6 +1,6 @@
 - [Home](wiki/Home)
 - Respro Packs API
-  - [Pack](wiki/Pack-API)
-  - [Assets](wiki/Assets)
-  - [Data](wiki/Data)
-- [Respro Registry API](wiki/Respro-Registry-API)
+  - [Pack](https://github.com/CebbysMods/respro-mod/wiki/Pack-API)
+  - [Assets](https://github.com/CebbysMods/respro-mod/wiki/Assets-API)
+  - [Data](https://github.com/CebbysMods/respro-mod/wiki/Data-API)
+- [Respro Registry API](https://github.com/CebbysMods/respro-mod/wiki/Respro-Registry-API)
