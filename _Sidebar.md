@@ -1,5 +1,6 @@
 - [Home](wiki/Home)
 - Respro Packs API
+  - [Assets](wiki/Pack)
   - [Assets](wiki/Assets)
   - [Data](wiki/Data)
 - [Respro Registry API](wiki/Respro-Registry-API)
