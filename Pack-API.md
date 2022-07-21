@@ -13,7 +13,7 @@ When pack registration method is called on **ResproRegistry** class following me
 |---|---|---|---|
 |1|setPackId|ResourceLocation|X|
 |2|setPackProfile|Consumer<PackProfileResourceInitializer>|X|
-|3|setResource|Class<Initializer>, ResourceLocation, Consumer<Initializer>||
+|3|setResource|Class\<Initializer\>, ResourceLocation, Consumer\<Initializer\>||
 |4|setDumpMode|Boolean||
 
 1. Setting pack identifier
