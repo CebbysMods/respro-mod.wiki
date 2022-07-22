@@ -1,6 +1,6 @@
 # Respro Pack API
 
-This page explains and shows how to generate and configure asset and data packs and configure their properties.
+This page explains and shows how to configure asset and data pack properties.
 
 # Prerequesites
 You will need to have an understanding of these concepts and methods to better understand the data generation section
@@ -8,7 +8,7 @@ You will need to have an understanding of these concepts and methods to better u
 - Initializers
 
 # Intro
-When pack registration method is called on **ResproRegistry** class following methods are available for asset and data pack configuration
+When the pack registration method is called on **ResproRegistry** class following methods are available for asset and data pack configuration
 |#|Method name|Parameters|Mandatory|
 |---|---|---|---|
 |1|setPackId|ResourceLocation|X|
