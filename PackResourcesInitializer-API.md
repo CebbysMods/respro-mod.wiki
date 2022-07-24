@@ -1,5 +1,3 @@
-# PackResourcesInitializer API
-
 ## Table of contents
 [1. Prerequisites](#Prerequisites)<br>
 [2. Intro](#Intro)<br>
