@@ -4,12 +4,15 @@
 [1. Prerequisites](#Prerequisites)<br>
 [2. Intro](#Intro)<br>
 [3. API](#API)<br>
-[3.1. Setting pack identifier](#3.1.-Setting-pack-identifier)<br>
-
+&emsp;[3.1. Setting pack identifier](#31-Setting-pack-identifier)<br>
+&emsp;[3.2. Setting pack profile](#32-Setting-pack-profile)<br>
+&emsp;[3.3. Setting pack identifier](#33Setting-pack-resource)<br>
+&emsp;[3.4. Setting pack identifier](#34-Setting-pack-dump-mode)<br>
 
 # 1. Prerequisites
 You will need to have an understanding of these concepts and methods to better understand the data generation section
 - Respro registries
+- Respro builders
 - Initializers
 
 # 2. Intro
@@ -40,6 +43,12 @@ API provided by the **PackProfileResourceInitializer**
 |2.5|setPackInsertionPosition|Position||
 |2.6|setAlwaysEnabled|Boolean||
 |2.7|setPinned|Boolean||
+
+## 3.3. Setting pack resource
+This is one of the most important API points in Respro. It will be used for every resource generation and registration in asset or data packs. The first parameter in this method is a class for an initializer interface. This interface before must have been registered in ResproBuilders.
+
+## 3.4. Setting pack dump mode
+
 
 
 
