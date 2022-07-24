@@ -2,6 +2,10 @@
 
 This page explains and shows how to configure asset and data pack properties.
 
+# Table of contents
+1. [Intro](#Intro)
+
+
 # Prerequesites
 You will need to have an understanding of these concepts and methods to better understand the data generation section
 - Respro registries
